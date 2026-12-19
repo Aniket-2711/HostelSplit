@@ -104,7 +104,7 @@ Open **http://localhost:3000** in your browser.
 
 **Aniket Bhardwaj**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/Aniket-2711
 
 ---
 

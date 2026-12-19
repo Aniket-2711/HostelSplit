@@ -1,0 +1,9 @@
+.invite-page { display:flex;flex-direction:column;gap:16px; }
+.invite-intro h2 { margin:0;font:700 23px "Plus Jakarta Sans",sans-serif;color:#202938; }
+.invite-intro p { color:#8A93A2;font-size:11px; }
+.invite-card { padding:20px;border:1px solid var(--hs-border);border-radius:13px;background:#fff;box-shadow:var(--hs-shadow); }
+.invite-card h3 { margin:0 0 7px;font:700 14px "Plus Jakarta Sans",sans-serif;color:#30394A; }
+.invite-card p { color:#8992A1;font-size:11px;line-height:1.6; }
+.invite-card button { padding:10px 14px;border:0;border-radius:8px;background:var(--hs-navy);color:#fff;font-size:10px;font-weight:650; }
+.invite-card form { display:flex;gap:8px;flex-wrap:wrap;margin-top:12px; }
+.invite-card input,.invite-card select { min-width:180px;flex:1;height:39px;padding:0 11px;border:1px solid var(--hs-border);border-radius:8px;background:#fff;color:#30394A;font-size:11px; }

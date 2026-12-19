@@ -1,0 +1,14 @@
+.simple-auth-page { min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 12% 8%,#ECE9FB 0,transparent 30%),var(--hs-bg); }
+.simple-auth-card { width:min(100%,430px);padding:34px;border:1px solid var(--hs-border);border-radius:18px;background:#fff;box-shadow:0 18px 50px rgba(35,59,114,.08); }
+.simple-auth-brand { display:inline-flex;align-items:center;gap:9px;margin-bottom:33px;color:#202938;font:800 17px "Plus Jakarta Sans",sans-serif; }
+.simple-auth-brand span { width:32px;height:32px;display:grid;place-items:center;border-radius:10px;background:var(--hs-navy);color:#fff; }
+.simple-auth-card h1 { margin:0;color:#202938;font:750 25px "Plus Jakarta Sans",sans-serif;letter-spacing:-.7px; }
+.simple-auth-copy { margin:9px 0 22px;color:#7D8797;font-size:12px;line-height:1.7; }
+.simple-auth-card form { display:flex;flex-direction:column;gap:9px; }
+.simple-auth-card label { display:flex;flex-direction:column;gap:7px;color:#566174;font-size:11px;font-weight:650; }
+.simple-auth-card input { height:43px;padding:0 12px;border:1px solid var(--hs-border);border-radius:8px;color:#30394A;background:#fff;font-size:12px; }
+.simple-auth-card input:focus { outline:none;border-color:var(--hs-violet);box-shadow:0 0 0 3px rgba(112,83,214,.08); }
+.simple-auth-card form button { height:43px;margin-top:8px;border:0;border-radius:8px;background:var(--hs-navy);color:#fff;font-size:12px;font-weight:700; }
+.simple-auth-message { margin:14px 0 0;padding:10px;border-radius:8px;background:#F5F7FA;color:#526075;font-size:11px;line-height:1.5; }
+.simple-auth-back { display:inline-block;margin-top:22px;color:var(--hs-violet);font-size:11px;font-weight:650; }
+@media(max-width:480px) { .simple-auth-card { padding:26px 21px; } }

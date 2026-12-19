@@ -1,0 +1,299 @@
+
+/* =========================================
+   HOSTELSPLIT - DASHBOARD LAYOUT
+========================================= */
+
+.dashboard-page {
+  min-height: 100vh;
+  background: var(--hs-bg);
+  padding: 0;
+}
+
+.dashboard-container {
+  min-height: 100vh;
+  display: flex;
+  background: var(--hs-bg);
+}
+
+.dashboard-main {
+  flex: 1;
+  min-width: 0;
+  padding: 0 34px 42px;
+  color: var(--hs-text);
+}
+
+/* =========================================
+   TOP HEADER
+========================================= */
+
+.app-topbar {
+  min-height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 2px 23px;
+  border-bottom: 1px solid var(--hs-border);
+  margin-bottom: 29px;
+}
+
+.topbar-title {
+  min-width: 0;
+}
+
+.topbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 9px;
+  color: #8B94A5;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+}
+
+.topbar-brand-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--hs-violet);
+  box-shadow: 0 0 0 4px #F0ECFF;
+}
+
+.topbar-brand-divider {
+  color: #CBD0DA;
+  font-weight: 400;
+}
+
+.topbar-title h1 {
+  margin: 0;
+  color: #202938;
+  font: 750 29px "Plus Jakarta Sans", sans-serif;
+  letter-spacing: -1.05px;
+  line-height: 1.2;
+}
+
+.topbar-subtitle {
+  margin: 6px 0 0;
+  color: #8791A1;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   RIGHT SIDE BRANDING
+========================================= */
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.topbar-tagline {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.topbar-tagline strong {
+  color: #344054;
+  font: 700 12px "Plus Jakarta Sans", sans-serif;
+}
+
+.topbar-tagline span {
+  color: #929BA9;
+  font-size: 10px;
+}
+
+.topbar-logo {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 16px;
+  background: #233B72;
+  color: #FFFFFF;
+  font: 800 29px "Plus Jakarta Sans", sans-serif;
+  letter-spacing: -1px;
+  box-shadow: 0 5px 12px rgba(35, 59, 114, 0.17);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.topbar-logo:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 16px rgba(35, 59, 114, 0.22);
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.shell-content {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   DASHBOARD PAGE HEADER
+========================================= */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin: 0 0 22px;
+}
+
+.welcome-text {
+  color: var(--hs-violet);
+  font-size: 11px;
+  font-weight: 700;
+  margin: 0 0 7px;
+}
+
+.dashboard-header h1 {
+  font: 700 25px "Plus Jakarta Sans", sans-serif;
+  letter-spacing: -0.8px;
+  margin: 0;
+  color: var(--hs-text);
+}
+
+.header-description {
+  color: var(--hs-muted);
+  font-size: 13px;
+  margin: 7px 0 0;
+}
+
+.header-date {
+  color: #667085;
+  background: #fff;
+  border: 1px solid var(--hs-border);
+  border-radius: 9px;
+  padding: 9px 12px;
+  font-size: 11px;
+}
+
+/* =========================================
+   DASHBOARD CONTENT CARDS
+========================================= */
+
+.dashboard-content {
+  background: #fff;
+  border: 1px solid var(--hs-border);
+  border-radius: 14px;
+  padding: 22px;
+  min-height: 160px;
+  box-shadow: var(--hs-shadow);
+}
+
+.dashboard-content h2 {
+  font: 650 16px "Plus Jakarta Sans", sans-serif;
+  margin: 0 0 10px;
+  color: var(--hs-text);
+}
+
+.dashboard-content p {
+  color: var(--hs-muted);
+  font-size: 12px;
+}
+
+/* =========================================
+   DASHBOARD LOWER GRID
+========================================= */
+
+.dashboard-lower-grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 16px;
+  align-items: stretch;
+  margin-top: 18px;
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+  .dashboard-lower-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 850px) {
+  .dashboard-main {
+    padding: 0 22px 32px;
+  }
+
+  .app-topbar {
+    gap: 16px;
+  }
+
+  .topbar-title h1 {
+    font-size: 26px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 680px) {
+  .dashboard-container {
+    flex-direction: column;
+  }
+
+  .dashboard-main {
+    padding: 0 15px 26px;
+  }
+
+  .app-topbar {
+    min-height: auto;
+    padding: 17px 0 20px;
+    margin-bottom: 20px;
+    align-items: flex-start;
+  }
+
+  .topbar-title h1 {
+    font-size: 24px;
+  }
+
+  .topbar-subtitle {
+    max-width: 230px;
+    font-size: 11px;
+  }
+
+  .topbar-tagline {
+    display: none;
+  }
+
+  .topbar-logo {
+    width: 45px;
+    height: 45px;
+    border-radius: 13px;
+    font-size: 24px;
+  }
+
+  .dashboard-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+.sidebar-loading {
+  width: 250px;
+  min-width: 250px;
+  min-height: 100vh;
+  background: #FFFFFF;
+  border-right: 1px solid var(--hs-border);
+}
+
+@media (max-width: 680px) {
+  .sidebar-loading {
+    display: none;
+  }
+}

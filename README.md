@@ -1,22 +1,111 @@
-# HostelSplit
-Shared expenses for hostel groups: equal, exact and percentage splits, balances, minimum-transfer settle-up and activity.
+# HostelSplit – Group Expense Management
 
-## Architecture
-Next.js (`frontend`) signs in with Supabase Auth and calls Express (`backend`), which queries Postgres as the signed-in user, so row-level security applies.
+**Split smarter. Live better, together.**
 
-## Setup
-1. The base tables, policies and triggers live in your Supabase project (not in this repository). Run `backend/supabase/migrations` 002 then 003 in the SQL Editor.
-2. Copy each `.env.example` to `.env` (backend) / `.env.local` (frontend) and fill it in.
-3. In each folder: `npm install`, then `npm run dev`. Tests: `npm test` in `backend`.
+HostelSplit is a full-stack expense-sharing application that helps roommates, friends, and groups manage shared expenses, track balances, and simplify settlements.
 
-## API (all under /api/groups, Bearer token)
-`GET|POST /`, `PATCH /:id`, `GET /:id/ledger`, `GET /:id/activity`, `POST /:id/members`, `POST /:id/members/:uid`,
-`POST /:id/expenses`, `PUT|DELETE /:id/expenses/:eid`, `POST /:id/settlements`
+## Features
 
-## Deploy
-- Backend (e.g. Render): root `backend`, build `npm install && npm run build`, start `npm start`, set the backend variables.
-- Frontend (e.g. Vercel): root `frontend`, set the frontend variables, `NEXT_PUBLIC_API_URL` to the backend URL.
-- Set `FRONTEND_URL` to the Vercel URL. In Supabase Auth URL settings, set the Site URL and allow `<site>/reset-password`.
+- **User Authentication:** Secure registration, login, and password reset.
+- **Group Management:** Create and manage expense-sharing groups.
+- **Expense Splitting:** Divide expenses equally, by exact amounts, or by percentages.
+- **Balance Tracking:** Track who owes whom within a group.
+- **Settlement Management:** Calculate optimized settlement suggestions.
+- **Database Security:** Authentication, authorization, and Row Level Security.
+- **Responsive UI:** Clean and modern interface.
 
-## Demo script (2 minutes)
-Sign in, create a group, invite a friend, add one expense of each split type, show balances, mark a payment paid, show activity and settings.
+## Tech Stack
+
+| Frontend | Backend & Database |
+|---|---|
+| Next.js | Node.js |
+| React | Express.js |
+| TypeScript | TypeScript |
+| CSS | Supabase |
+|  | PostgreSQL |
+
+## Project Structure
+
+```text
+HostelSplit/
+├── frontend/       # Next.js application
+├── backend/        # Express API and business logic
+├── files to read/  # Project documentation
+├── README.md
+└── .gitignore
+```
+
+## Getting Started
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/Aniket-2711/HostelSplit.git
+cd HostelSplit
+```
+
+**2. Install dependencies**
+
+
+cd backend
+npm install
+```
+
+
+cd frontend
+npm install
+```
+
+**3. Configure environment variables**
+
+Create `backend/.env` and `frontend/.env.local` using the respective `.env.example` files.
+
+Add your Supabase project configuration and required credentials.
+
+**4. Configure the database**
+
+Create a Supabase project and run the SQL migration files from `backend/supabase/migrations/` in chronological order.
+
+**5. Start the application**
+
+Backend:
+
+```bash
+cd backend
+npm run dev
+```
+
+Frontend (in a separate terminal):
+
+```bash
+cd frontend
+npm run dev
+```
+
+Open **http://localhost:3000** in your browser.
+
+## Screenshots
+
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Groups
+![Groups](screenshots/groups.png)
+
+### Group Details
+![Group Details](screenshots/group details.png)
+
+### Login
+![Login](screenshots/login.png)
+
+## Author
+
+**Aniket Bhardwaj**
+
+GitHub: https://github.com/YOUR_USERNAME
+
+---
+
+*Built as a full-stack web development project.*
